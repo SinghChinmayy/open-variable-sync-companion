@@ -22,3 +22,9 @@ cd open-variable-sync-companion
 SDK source is pinned as a git submodule, not a floating dependency. Upstream: https://github.com/the-momentum/open_wearables_android_sdk (README declares MIT; bundled Samsung binaries have separate terms). No Pewceps code or credentials are included.
 
 This initial version requires device/server acceptance testing before production use. GitHub publication is not a Play Store release.
+
+## Signed release builds
+
+Release signing uses `~/.config/open-variable-sync-companion/release.jks` (alias `release`) and a sibling `release-password` file. These are private local files, never committed. Back up both securely: future updates require the same key. Run `./gradlew :app:assembleRelease :app:lintRelease` with JDK 17+.
+
+The release APK uses a different certificate from the initial debug preview. Existing debug installations must be uninstalled before installing the release APK; reconnect and grant permissions again. This clears local app state, not records already uploaded to your server. Release compilation does not imply end-to-end validation.
