@@ -1,12 +1,16 @@
-# Open Variable Sync Companion
+# Open Variable Sync Companion for Android
 
 Independent Android companion for Open Wearables servers. Not affiliated with or endorsed by Open Wearables or The Momentum. The app name has not received trademark clearance.
 
 Reads supported, permitted Health Connect data and uploads it to your HTTPS Open Wearables server using the official Android SDK. Includes connect, permission request, start, pause, status and disconnect controls. No analytics or health dashboard.
 
+[Download Android APK](https://github.com/SinghChinmayy/open-variable-sync-companion/releases/download/v0.1.0-release/app-release.apk) · [Setup and app details](https://chinmaysingh.me/blogs/open-variable-sync-companion)
+
+This is an independent Android client. Open Wearables also offers its own [Connect App for iOS and Android](https://openwearables.io/platform/connect-app).
+
 ## Setup
 
-Install the debug APK, enter your server HTTPS URL, existing Open Wearables user ID and API key, then grant Health Connect access and start sync. Use only a trusted personal deployment: API keys can have broad privileges. Credentials are stored by the SDK in encrypted storage. Backup and cleartext traffic are disabled. Disconnect removes the local session; remove uploaded records through your server.
+Install the [signed Android APK](https://github.com/SinghChinmayy/open-variable-sync-companion/releases/download/v0.1.0-release/app-release.apk), enter your server HTTPS URL, existing Open Wearables user ID and API key, then grant Health Connect access and start sync. Use only a trusted personal deployment: API keys can have broad privileges. Credentials are stored by the SDK in encrypted storage. Backup and cleartext traffic are disabled. Disconnect removes the local session; remove uploaded records through your server.
 
 Android 10+; Health Connect must be available. Only SDK-supported records that other apps have written and you authorize can sync. History and background execution follow Android and SDK limits. Samsung Health is bundled by upstream but this app selects Health Connect only.
 
